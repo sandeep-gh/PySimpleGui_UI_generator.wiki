@@ -1,7 +1,7 @@
 #Under development
 
 This repo provides a set of APIs to describe UI-template and generate UI-layout and associated code stubs. To showcase we will create a layout that looks as follows:
- ![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/ex_2_layout.png)
+ ![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/ex_2_layout.png)  
 The snippet below gives a flavor how the API looks-n-feels. It describes two button elements that are to be stacked horizontally and framed.
 
 ```python
