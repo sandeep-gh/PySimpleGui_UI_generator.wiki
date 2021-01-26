@@ -3,7 +3,8 @@
 This repo provides a set of APIs to describe UI-template and generate UI-layout and associated code stubs.
 
 ## A layout with three 2-column tables  with a checkboxe each
-![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/tests/checkbox_tbl_example.png)
+![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/tests/checkbox_tbl_example.png)  
+
 Define a text element
 ```python
 text_gelem = Gelem(sg.Text,  sty={"auto_size_text": 'False',
