@@ -1,8 +1,6 @@
 #Under development
 
-This repo provides a set of APIs to describe UI-template and generate UI-layout and associated code stubs. To showcase we will create a layout that looks as follows:
- ![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/ex_2_layout.png)  
-The snippet below gives a flavor how the API looks-n-feels. It describes two button elements that are to be stacked horizontally and framed.
+This repo provides a set of APIs to describe UI-template and generate UI-layout and associated code stubs.
 
 ## A layout with three 2-column tables  with a checkboxe each
 ![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/tests/checkbox_tbl_example.png)
@@ -67,6 +65,10 @@ window.close()
 
 
 ## Currently outdated
+ To showcase we will create a layout that looks as follows:
+ ![example layout](https://github.com/sandeep-gh/PySimpleGui_UI_generator/blob/main/ex_2_layout.png)  
+The snippet below gives a flavor how the API looks-n-feels. It describes two button elements that are to be stacked horizontally and framed.
+
 ```python
 bld1 = BlockLD([
     Gelem("button1", "button 1", sg.Button,  sty={"auto_size_button": 'False',
